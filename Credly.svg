@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="256" height="256" viewBox="0 0 256 256" xml:space="preserve">
+<g style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: none; fill-rule: nonzero; opacity: 1;" transform="translate(1.4065934065934016 1.4065934065934016) scale(2.81 2.81)">
+	<circle cx="45" cy="45" r="45" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(16,135,224); fill-rule: nonzero; opacity: 1;" transform="  matrix(1 0 0 1 0 0) "/>
+	<path d="M 45 74.438 c -16.233 0 -29.439 -13.206 -29.439 -29.438 c 0 -16.233 13.206 -29.439 29.439 -29.439 c 7.005 0 13.796 2.509 19.121 7.064 l -7.799 9.119 c -3.154 -2.697 -7.176 -4.183 -11.322 -4.183 c -9.616 0 -17.439 7.823 -17.439 17.439 c 0 9.615 7.823 17.438 17.439 17.438 c 4.147 0 8.168 -1.485 11.322 -4.183 l 7.799 9.119 C 58.796 71.93 52.005 74.438 45 74.438 z" style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 10; fill: rgb(255,255,255); fill-rule: nonzero; opacity: 1;" transform=" matrix(1 0 0 1 0 0) " stroke-linecap="round"/>
+</g>
+</svg>
